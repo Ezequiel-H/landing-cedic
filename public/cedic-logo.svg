@@ -1,0 +1,7 @@
+<svg width="240" height="56" viewBox="0 0 240 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="240" height="56" fill="white"/>
+  <rect width="56" height="56" rx="14" fill="#0369A1"/>
+  <path d="M17 28C17 22.4772 21.4772 18 27 18H39V24H27C24.7909 24 23 25.7909 23 28C23 30.2091 24.7909 32 27 32H35V38H27C21.4772 38 17 33.5228 17 28Z" fill="white"/>
+  <text x="68" y="26" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">CEDIC</text>
+  <text x="68" y="42" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="11">Centro de Investigacion Clinica</text>
+</svg>
