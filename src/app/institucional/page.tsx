@@ -3,7 +3,7 @@ import { institucionalContent } from "@/data/site-content";
 
 export const metadata: Metadata = {
   title: "Institucional | CEDIC",
-  description: "Mision, vision y valores institucionales de CEDIC.",
+  description: "Misión, visión y valores institucionales de CEDIC.",
 };
 
 export default function InstitucionalPage() {
@@ -27,7 +27,7 @@ export default function InstitucionalPage() {
 
             <section className="space-y-4">
               <h2 className="text-[28px] leading-none font-normal tracking-tight text-[#243650]">
-                Nuestra vision
+                Nuestra visión
               </h2>
               <p className="text-[20px] leading-[1.45] text-[#4f5560]">
                 {institucionalContent.vision}

@@ -18,26 +18,26 @@ export default function ContactanosPage() {
               <path d="M29.8 10.5L31.8 8.6" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" />
             </svg>
           </span>
-          <h1 className="mt-2 text-[41px] leading-[1.08] text-[#2d3f61] md:text-[42px]">
+          <h1 className="mt-2 text-3xl leading-[1.08] text-[#2d3f61] sm:text-4xl md:text-[42px]">
             {contactInfo.scheduleTitle}
           </h1>
-          <p className="mt-4 text-[38px] leading-tight text-[#3c3c3c] md:text-[39px]">
+          <p className="mt-4 text-2xl leading-tight text-[#3c3c3c] sm:text-3xl md:text-[39px]">
             Lunes a Viernes
           </p>
-          <p className="mt-1 text-[38px] leading-tight text-[#3c3c3c] md:text-[39px]">
+          <p className="mt-1 text-2xl leading-tight text-[#3c3c3c] sm:text-3xl md:text-[39px]">
             8:00 a 16:00hs
           </p>
         </div>
 
         <div className="mx-auto mt-12 grid max-w-[980px] gap-8 md:grid-cols-2 md:items-start md:gap-10">
           <div className="text-center md:text-left">
-            <h2 className="text-[48px] leading-[1.02] text-[#2d3f61] md:text-[49px]">
+            <h2 className="text-4xl leading-[1.02] text-[#2d3f61] sm:text-5xl md:text-[49px]">
               {contactInfo.title}
             </h2>
             <div className="mt-3 space-y-1 text-[17px] leading-[1.4] text-[#828282]">
               <p>Av Santa Fe 1480 1°, C1060 ABN, Buenos Aires</p>
               <p>{contactInfo.email}</p>
-              <p>Telefono: {contactInfo.phone}</p>
+              <p>Teléfono: {contactInfo.phone}</p>
               <p>WhatsApp: {contactInfo.whatsapp}</p>
             </div>
           </div>

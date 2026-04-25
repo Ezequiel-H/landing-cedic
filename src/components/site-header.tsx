@@ -28,7 +28,9 @@ export function SiteHeader() {
             type="button"
             className="rounded-md border border-slate-300 px-3 py-1 text-sm text-slate-800"
             onClick={() => setOpen((current) => !current)}
-            aria-label="Abrir menu"
+            aria-expanded={open}
+            aria-controls="site-mobile-nav"
+            aria-label={open ? "Cerrar menu" : "Abrir menu"}
           >
             Menu
           </button>
@@ -68,22 +70,26 @@ export function SiteHeader() {
         </div>
 
       </div>
-      {open ? (
-        <nav className="border-t border-slate-100 px-4 py-2 md:hidden">
-          <div className="mx-auto flex w-full max-w-[980px] flex-col">
-            {navItems.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                onClick={() => setOpen(false)}
-                className="rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-100"
-              >
-                {item.label}
-              </Link>
-            ))}
-          </div>
-        </nav>
-      ) : null}
+      <nav
+        id="site-mobile-nav"
+        className={`border-t border-slate-100 px-4 py-2 md:hidden ${open ? "" : "hidden"}`}
+        aria-hidden={!open}
+      >
+        <div className="mx-auto flex w-full max-w-[980px] flex-col">
+          {navItems.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              onClick={() => {
+                window.setTimeout(() => setOpen(false), 0);
+              }}
+              className="rounded-md px-3 py-2 text-sm text-slate-700 hover:bg-slate-100"
+            >
+              {item.label}
+            </Link>
+          ))}
+        </div>
+      </nav>
     </header>
   );
 }

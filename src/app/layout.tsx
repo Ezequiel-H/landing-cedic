@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import "./globals.css";
@@ -14,12 +14,17 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CEDIC | Centro de Investigacion Clinica",
+  title: "CEDIC | Centro de Investigación Clínica",
   description:
-    "Centro medico con atencion integral, especialidades y enfoque en investigacion clinica.",
+    "Centro médico con atención integral, especialidades y enfoque en investigación clínica.",
   icons: {
     icon: "/cedic-logo-favicon.jpg",
   },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({

@@ -99,21 +99,21 @@ export const alianzas = {
   heading: "Colaboramos con",
   highlight: "Nuevos Proyectos",
   contactName: "Dra. Elizabeth Gelersztein",
-  contactRole: "Directora Medica",
+  contactRole: "Directora médica",
   contactEmail: "elizabeth.g@cedic-argentina.com.ar",
 };
 
 export const derivadores = {
-  title: "Como derivar un paciente?",
+  title: "¿Cómo derivar un paciente?",
   description:
-    "Si usted es un profesional de la salud y desea derivar a un paciente para su evaluacion asistencial o para eventual participacion en estudio clinico complete el formulario.",
+    "Si usted es un profesional de la salud y desea derivar a un paciente para su evaluación asistencial o para eventual participación en estudio clínico complete el formulario.",
   fields: [
-    "Medico derivador",
+    "Médico derivador",
     "Email de contacto",
     "Paciente",
-    "Tipo de derivacion",
-    "Telefono de contacto",
-    "Detalles de la derivacion",
+    "Tipo de derivación",
+    "Teléfono de contacto",
+    "Detalles de la derivación",
   ],
 };
 

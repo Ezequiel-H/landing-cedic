@@ -39,8 +39,8 @@ export function DerivadoresForm() {
 
   return (
     <div className="w-full bg-[#efefef] pb-12">
-      <div className="flex h-[72px] items-center justify-center bg-[#d7d7d7]">
-        <h1 className="text-[56px] font-normal leading-none tracking-[-0.01em] text-[#213f69]">
+      <div className="flex min-h-[72px] items-center justify-center bg-[#d7d7d7] px-4 py-3">
+        <h1 className="text-center text-3xl font-normal leading-tight tracking-[-0.01em] text-[#213f69] sm:text-4xl md:text-[56px] md:leading-none">
           Derivadores
         </h1>
       </div>

@@ -39,7 +39,7 @@ export default function AlianzasPage() {
   return (
     <div className="w-full pt-5">
       <div className="mx-auto w-full max-w-[980px]">
-        <h1 className="text-center text-[52px] leading-none tracking-[-0.02em] text-[#1f3f69]">
+        <h1 className="text-center text-3xl leading-none tracking-[-0.02em] text-[#1f3f69] sm:text-4xl md:text-[52px]">
           Colaboramos con
         </h1>
 
@@ -47,21 +47,21 @@ export default function AlianzasPage() {
       </div>
 
       <section className="w-full bg-[#e6e6e6] px-6 py-[32px] md:px-0">
-        <div className="mx-auto flex max-w-[980px] min-h-[200px] md:px-[92px]">
-          <div className="w-[44%]">
-            <h2 className="text-[40px] leading-[1.1] tracking-[-0.02em] text-[#1f3f69]">
+        <div className="mx-auto flex min-h-[200px] max-w-[980px] flex-col gap-6 md:flex-row md:gap-0 md:px-[92px]">
+          <div className="w-full md:w-[44%]">
+            <h2 className="text-2xl leading-[1.1] tracking-[-0.02em] text-[#1f3f69] sm:text-3xl md:text-[40px]">
               Nuevos Proyectos
             </h2>
           </div>
-          <div className="w-[56%] pr-10 text-[18px] leading-[1.62] text-[#8c8c8c]">
+          <div className="w-full text-base leading-[1.62] text-[#8c8c8c] md:w-[56%] md:pr-10 md:text-[18px]">
             <p>
-              Cada evaluacion de factibilidad es analizada cuidadosamente por un equipo
-              multidisciplinario, que incluye experiencia medica y de buenas practicas en
-              investigacion clinica. Si desea enviar un Cuestionario de Factibilidad no dude en
+              Cada evaluación de factibilidad es analizada cuidadosamente por un equipo
+              multidisciplinario, que incluye experiencia médica y de buenas prácticas en
+              investigación clínica. Si desea enviar un Cuestionario de Factibilidad no dude en
               contactarse con:
             </p>
             <p className="mt-4">Dra. Elizabeth Gelersztein</p>
-            <p>Directora Medica</p>
+            <p>Directora médica</p>
             <p>
               <a href="mailto:elizabeth.g@cedic-argentina.com.ar" className="underline">
                 elizabeth.g@cedic-argentina.com.ar

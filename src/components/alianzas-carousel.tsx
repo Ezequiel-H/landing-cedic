@@ -45,7 +45,7 @@ export function AlianzasCarousel({ items }: { items: CarouselItem[] }) {
         type="button"
         aria-label="Anterior"
         onClick={prev}
-        className="absolute left-[26px] top-[95px] z-10 text-[34px] leading-none text-[#bfbfbf]"
+        className="absolute left-2 top-[95px] z-10 text-[34px] leading-none text-[#bfbfbf] sm:left-[26px]"
       >
         &#8249;
       </button>
@@ -58,10 +58,11 @@ export function AlianzasCarousel({ items }: { items: CarouselItem[] }) {
           width={321}
           height={170}
           unoptimized
+          priority
           className="h-[82px] w-auto object-contain"
         />
 
-        <div className="mt-10 flex flex-wrap justify-center gap-[8px] px-16">
+        <div className="mt-10 flex flex-wrap justify-center gap-[8px] px-10 sm:px-16">
           {safeItems.map((item, dotIndex) => (
             <button
               key={item.src}
@@ -80,7 +81,7 @@ export function AlianzasCarousel({ items }: { items: CarouselItem[] }) {
         type="button"
         aria-label="Siguiente"
         onClick={next}
-        className="absolute right-[26px] top-[95px] z-10 text-[34px] leading-none text-[#bfbfbf]"
+        className="absolute right-2 top-[95px] z-10 text-[34px] leading-none text-[#bfbfbf] sm:right-[26px]"
       >
         &#8250;
       </button>

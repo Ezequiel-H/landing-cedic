@@ -27,7 +27,7 @@ export default function HomePage() {
         />
         <div className="absolute inset-0 bg-slate-900/30" />
         <div className="absolute inset-0 flex items-center justify-center px-6">
-          <h1 className="max-w-[740px] text-center text-4xl font-medium leading-tight text-white md:text-[54px]">
+          <h1 className="max-w-[740px] text-center text-3xl font-medium leading-tight text-white sm:text-4xl md:text-[54px]">
             Bienvenidos a CEDIC Centro de Investigación Clínica
           </h1>
         </div>
